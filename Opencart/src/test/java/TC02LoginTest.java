@@ -9,17 +9,21 @@ public class TC02LoginTest extends BaseClass{
     public void verifylogin(){
         logger.info("*****Strating TC02LoginTest");
        try {
+           //homepage
            HomePage hp = new HomePage(driver);
            hp.clickMyAccount();
            hp.ClickLoginButton();
 
+           //loginpage
            LoginPage lp = new LoginPage(driver);
            lp.setEmail(p.getProperty("email"));
            lp.setPassword(p.getProperty("password"));
            lp.ClickLoginbutton();
 
+           //myaccountpage
            MyAccountPage mccp = new MyAccountPage(driver);
            boolean targetpage = mccp.isMyaccountVisible();
+           //Assert.assertTrue(targetpage);
            Assert.assertEquals(targetpage, true, "Login failed");
        }
        catch (Exception e)

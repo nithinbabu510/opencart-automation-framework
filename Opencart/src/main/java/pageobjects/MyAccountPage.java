@@ -12,6 +12,8 @@ public class MyAccountPage extends BasePage{
 
     @FindBy(xpath = "//h2[normalize-space()='My Account']")
     WebElement MyAccountTxt;
+    @FindBy(xpath = "//a[@class='list-group-item'][normalize-space()='Logout']")
+    WebElement Logoutlnk;
 
     public boolean isMyaccountVisible(){
         try {
@@ -21,5 +23,8 @@ public class MyAccountPage extends BasePage{
         System.out.println( e.getMessage());
         return false;
         }
+    }
+    public  void clickLogoutBtn(){
+        Logoutlnk.click();
     }
 }
