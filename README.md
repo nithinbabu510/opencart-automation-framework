@@ -1,30 +1,41 @@
-\# Automation Test Framework
+# Opencart Automation Test Framework
 
+A Selenium-based automation framework developed to test the Opencart e-commerce application using Java, TestNG, and Maven.
 
+The framework follows the Page Object Model (POM) design pattern for better maintainability and reusability.
 
-\## Tech Stack
+---
 
-\- Java
+## Tech Stack
 
-\- Selenium WebDriver
+- Java
+- Selenium WebDriver
+- TestNG
+- Maven
+- IntelliJ IDEA
 
-\- TestNG
+---
 
-\- Maven
+- **PageObjects** – Contains reusable page classes  
+- **TestCases** – Contains test scripts  
+- **BaseClass** – WebDriver setup and configuration  
+- **Testdata** – Stores external test data files  
 
-\- IntelliJ IDEA
+---
 
+## Features Implemented
 
+- Account Registration Test
+- Login Test
+- Page Object Model (POM) implementation
+- Config file-based setup
 
-\## How to run tests
+- ## Design Pattern Used
 
-mvn clean test
+- Page Object Model (POM)
+- Base Class for WebDriver initialization
 
+- ##Purpose
 
-
-\## Notes
-
-This project is for learning and practicing QA automation.
-
-
+This project was developed to practice automation testing concepts and framework structure using Selenium with Java.
 
